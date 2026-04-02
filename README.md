@@ -1,4 +1,3 @@
-~~~python
 # UniMixer
 
 A minimal single-file PyTorch implementation of **UniMixer: Unifying Context and Latent Distribution Tokens for Generative Watch Time Prediction**.
@@ -53,12 +52,3 @@ model = UniMixer(
     mixer_layers=2
 )
 ```
-
-## Notes
-
-This repository is intended as a minimal and educational implementation of UniMixer. It only contains the core model and does not include a full training pipeline or dataset preprocessing.
-
-## License
-
-Please add a license if needed.
-~~~
